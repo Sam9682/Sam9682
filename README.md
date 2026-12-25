@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ML
 - 📫 How to reach me lepetre@yahoo.fr / samuel.lepetre@ovhcloud.com
 - 🚀 Developer of :
-    * https://softfluid.fr
+    * https://agentic-ai-plateform.com
     * https://hypervisia.fr
   
 <!---
